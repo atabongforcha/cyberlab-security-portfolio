@@ -53,3 +53,8 @@ Simulated a controlled password spray against six Active Directory test accounts
 - Vulnerable Service Investigation
 - PowerShell Activity Detection
 - Incident Response & Remediation
+
+
+## Modernized UMGC Graduate Cybersecurity Projects
+
+[Explore all 31 modernized case studies](umgc-modernized/README.md) across six graduate courses, with [crosswalk to the existing 50-project roadmap](umgc-modernized/PORTFOLIO-CROSSWALK.md), validation worksheets, and reproducible offline evidence. These complement the existing CyberLab implementations; they are not additional completed lab projects.
