@@ -1,0 +1,38 @@
+test_analyst_write (test_security_gate.AIToolPolicyTests.test_analyst_write) ... ok
+test_external_destination (test_security_gate.AIToolPolicyTests.test_external_destination) ... ok
+test_missing_context (test_security_gate.AIToolPolicyTests.test_missing_context) ... ok
+test_operator_no_approval (test_security_gate.AIToolPolicyTests.test_operator_no_approval) ... ok
+test_operator_with_approval (test_security_gate.AIToolPolicyTests.test_operator_with_approval) ... ok
+test_sensitive_data (test_security_gate.AIToolPolicyTests.test_sensitive_data) ... ok
+test_unauthorized (test_security_gate.AIToolPolicyTests.test_unauthorized) ... ok
+test_unknown_role (test_security_gate.AIToolPolicyTests.test_unknown_role) ... ok
+test_unknown_tool (test_security_gate.AIToolPolicyTests.test_unknown_tool) ... ok
+test_untrusted_context (test_security_gate.AIToolPolicyTests.test_untrusted_context) ... ok
+test_valid_analyst (test_security_gate.AIToolPolicyTests.test_valid_analyst) ... ok
+test_wrong_operation_approval (test_security_gate.AIToolPolicyTests.test_wrong_operation_approval) ... ok
+test_wrong_request_approval (test_security_gate.AIToolPolicyTests.test_wrong_request_approval) ... ok
+test_absent_resource (test_security_gate.CloudPolicyTests.test_absent_resource) ... ok
+test_aws_compliant_fixture (test_security_gate.CloudPolicyTests.test_aws_compliant_fixture) ... ok
+test_aws_encryption_algorithm (test_security_gate.CloudPolicyTests.test_aws_encryption_algorithm) ... ok
+test_azure_compliant_fixture (test_security_gate.CloudPolicyTests.test_azure_compliant_fixture) ... ok
+test_azure_https (test_security_gate.CloudPolicyTests.test_azure_https) ... ok
+test_azure_public_items (test_security_gate.CloudPolicyTests.test_azure_public_items) ... ok
+test_azure_public_network (test_security_gate.CloudPolicyTests.test_azure_public_network) ... ok
+test_azure_shared_access_key (test_security_gate.CloudPolicyTests.test_azure_shared_access_key) ... ok
+test_azure_tls (test_security_gate.CloudPolicyTests.test_azure_tls) ... ok
+test_destructive_action (test_security_gate.CloudPolicyTests.test_destructive_action) ... ok
+test_duplicate_resource (test_security_gate.CloudPolicyTests.test_duplicate_resource) ... ok
+test_invalid_plan (test_security_gate.CloudPolicyTests.test_invalid_plan) ... ok
+test_invalid_resource (test_security_gate.CloudPolicyTests.test_invalid_resource) ... ok
+test_missing_key (test_security_gate.CloudPolicyTests.test_missing_key) ... ok
+test_public_acl (test_security_gate.CloudPolicyTests.test_public_acl) ... ok
+test_public_policy (test_security_gate.CloudPolicyTests.test_public_policy) ... ok
+test_unknown_azure_field (test_security_gate.CloudPolicyTests.test_unknown_azure_field) ... ok
+test_unknown_profile (test_security_gate.CloudPolicyTests.test_unknown_profile) ... ok
+test_unknown_public_block (test_security_gate.CloudPolicyTests.test_unknown_public_block) ... ok
+test_versioning_disabled (test_security_gate.CloudPolicyTests.test_versioning_disabled) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.002s
+
+OK

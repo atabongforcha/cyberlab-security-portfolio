@@ -1,0 +1,53 @@
+# Standalone example; copy into its own directory as main.tf for review.
+# NOT deployed or terraform-validated here. Do not use production accounts.
+terraform {
+  required_version = ">= 1.5.0"
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = "~> 5.0"
+    }
+  }
+}
+variable "region" {
+  type = string
+}
+variable "bucket_name" {
+  type = string
+}
+variable "kms_key_arn" {
+  type = string
+}
+provider "aws" {
+  region = var.region
+}
+resource "aws_s3_bucket" "evidence" {
+  bucket = var.bucket_name
+  force_destroy = false
+  tags = { Purpose = "isolated-cyberlab-reference" }
+}
+resource "aws_s3_bucket_public_access_block" "evidence" {
+  bucket                  = aws_s3_bucket.evidence.id
+  block_public_acls       = true
+  ignore_public_acls      = true
+  block_public_policy     = true
+  restrict_public_buckets = true
+}
+resource "aws_s3_bucket_server_side_encryption_configuration" "evidence" {
+  bucket = aws_s3_bucket.evidence.id
+  rule {
+    apply_server_side_encryption_by_default {
+      sse_algorithm     = "aws:kms"
+      kms_master_key_id = var.kms_key_arn
+    }
+    bucket_key_enabled = true
+  }
+}
+resource "aws_s3_bucket_versioning" "evidence" {
+  bucket = aws_s3_bucket.evidence.id
+  versioning_configuration {
+    status = "Enabled"
+  }
+}
+# Additional work: IAM/key policy, TLS-only resource policy, access logs,
+# retention, endpoint restrictions, budget, lifecycle and independent review.
