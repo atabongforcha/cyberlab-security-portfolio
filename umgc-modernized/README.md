@@ -11,7 +11,7 @@ This collection connects graduate cybersecurity coursework with current security
 
 ## Integration with existing CyberLab
 
-See the [31-project crosswalk](PORTFOLIO-CROSSWALK.md) to the existing 50-project roadmap. Existing implementations remain canonical; no duplicate lab projects or unverified completions are counted.
+See the [31-project crosswalk](PORTFOLIO-CROSSWALK.md) to the [integrated 25-package roadmap](../ROADMAP.md), which retains all 50 legacy IDs, maps each of the 31 case studies to exactly one primary work package, and preserves all 11 completed legacy outcomes across 10 evidence folders. Existing implementations remain canonical; no duplicate lab projects or unverified completions are counted.
 
 ## Project index
 
