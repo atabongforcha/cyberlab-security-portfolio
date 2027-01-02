@@ -16,8 +16,8 @@ Cybersecurity engineering and architecture portfolio spanning hybrid/cloud secur
 
 ## Evidence at a glance
 
-- [Existing CyberLab project roadmap](ROADMAP.md): 50 planned or tracked lab projects; the roadmap is the canonical project ID/status register.
-- [Ten existing lab project folders](#existing-cyberlab-implementations) with documentation and evidence as recorded in each project.
+- [Integrated CyberLab project roadmap](ROADMAP.md): 25 distinct packages (10 preserved evidence packages and 15 prioritized work packages); all 50 legacy IDs and 31 graduate case-study IDs are traceable within the canonical register.
+- [Ten existing lab project folders](#existing-cyberlab-implementations) with documentation and evidence as recorded in each project, covering 11 completed legacy outcomes.
 - [31 modernized UMGC case studies](umgc-modernized/README.md) from six graduate courses, linked to the same roadmap through a [crosswalk](umgc-modernized/PORTFOLIO-CROSSWALK.md); not 31 additional completed labs.
 - [UMGC reference validation report](umgc-modernized/VALIDATION-STATUS-2026-12-26.md): 94/94 offline fixture checks; 0/31 live UMGC acceptances verified in that run.
 - [Engineering showcase](engineering-showcase/README.md): 33/33 additional unit tests on synthetic policy inputs. Terraform snippets are review-only and not provider-validated or deployed. These checks are not production control effectiveness.
@@ -54,7 +54,7 @@ Lab technologies: VMware Workstation, Windows Server 2025 / AD DS, Windows 11, S
 
 - Account lockout: existing Splunk correlation of Kerberos authentication failures (4771) and account lockouts (4740).
 - Password spray: a documented controlled exercise with six test accounts, Event ID 4625 correlation and a scheduled high-severity alert.
-- Upcoming work (tracked in the roadmap): network reconnaissance detection, vulnerable service investigation, PowerShell activity detection, and incident response/remediation.
+- Upcoming work (tracked in the roadmap; [CST 640 digital forensics pilot](ROADMAP.md#wp01) is the first implementation priority): network reconnaissance detection, vulnerable service investigation, PowerShell activity detection, and incident response/remediation.
 
 ## Graduate cybersecurity modernization
 
